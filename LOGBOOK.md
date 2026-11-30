@@ -288,3 +288,16 @@ Notebook: 'notebooks/2026-11-23_wp1_label_maps.ipynb'
     * WP6 lighter (setup physics now in WP2); CNN occlusion is first to cut if need be.
     * WP1 unchanged; eye labels are blind, so they can be reused to score any later threshold version.
 
+## 29-11-2026 - SESSION: WP1, class definitions
+*(Written up on 30-11-2026)*
+Notebook: 'notebooks/2026-11-29_wp1_class_definitions.ipynb' 
+
+- **Prominence** (SciPy): height above the higher of the two bases (lowest point before a higher peak); in dB. Explains false peak on the broad 1531 nm hump; can be suppressed using 'wlen'
+- **Paper class definitions** (Suresh et al. Fig. 2): soliton (high N, narrow RF around DC), CW (single line, narrow RF), broad/narrow unstable (high/low N, large RF)
+- **Example spectra** (12 chosen exploration cells, seed 123, added to 'data/viewed_cells.json'; 'figures/2026-11-29_class_definitions_examples.png'):
+    - CW and solitons cells show a periodic RF ripple below ~5MHz -> setup background
+    - "Other" cells: broad RF hump -> unstable. MAP01 disputed cells: weakly unstable (3 cells)
+    - -> RF judged against each map's average CW RF spectrum 
+- **Class definitions frozen 29-11-2026:** 'docs/class_definitions.md' (CW/soliton/unstable [broad/narrow if obvious]/quiet comb/unsure; RF first)
+
+- Commit: code []
