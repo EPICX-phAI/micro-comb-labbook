@@ -300,4 +300,16 @@ Notebook: 'notebooks/2026-11-29_wp1_class_definitions.ipynb'
     - -> RF judged against each map's average CW RF spectrum 
 - **Class definitions frozen 29-11-2026:** 'docs/class_definitions.md' (CW/soliton/unstable [broad/narrow if obvious]/quiet comb/unsure; RF first)
 
+- Commit: code [edd4360]
+
+## 30-11-2026/01-12-2026 - SESSION: WP1, eye-labelling + labelling protocol
+Notebook: 'notebooks/2026-11-30_wp1_labelling_sample.ipynb'
+
+- **Sampling design:** stratified random per map by general-majority label (20 soliton / 15 CW/ 15 other), so their are enough solitons for precision/recall; targeted: general/tuned disagreement (15 each, MAP01/02) + soliton boundary cells from tuned labels (10 per map); ~10% hidden repeats. Seed 124; viewed cells excluded.
+- **Sample:** 150 random + 60 targeted = 210 cells + 21 hidden repeats -> 231 entries, shuffled with repeats >= 20 positions from their original.
+- **Frozen:** 'data/labelling_sample.csv', 'docs/labelling_protocol.md'  (unsure excluded; repeat mismatches -> kappa from raw labels, reference by one blind re-review; threshold labels never consulted)
+- **Project plan feedback:** actions tracked; labelling protocol written in response to "explain how disagreements in the reference labels will be resolved". 
+
+**Next steps:** blind labelling tool -> label 231 cells -> WP1 comparison 
+
 - Commit: code []
