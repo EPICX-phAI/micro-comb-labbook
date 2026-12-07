@@ -312,4 +312,18 @@ Notebook: 'notebooks/2026-11-30_wp1_labelling_sample.ipynb'
 
 **Next steps:** blind labelling tool -> label 231 cells -> WP1 comparison 
 
-- Commit: code []
+- Commit: code [20fe080]
+
+## 02-12-2026/04-12-2026/07-12-2026 - SESSION: WP1, blind labelling tool
+Notebook: 'notebooks/2026-12-02_wp1_blind_labelling_tool.ipynb'
+
+- **Tool:** show one card (OSA + RF, against CW reference). records c/s/u/q/x, saves after every card, resumes after stopping. Threshold labels hidden.
+- **Class definitions clarified before labelling (29-11-2026):** CW background defined.
+- **CW Reference:** (median RF on N = 1 cells per map)
+- **Eye-labelling complete:** all 231 cards (completed 07-12-2026). 'data/eye_labels.csv' committed as raw record
+
+**Next steps:** check labels -> repeat self-consistency if needed -> resolve mismatches -> threshold vs eye comparison (soliton precision/recall, general vs tuned)
+
+## 03-12-2026 - MEETING: Supervisor & Co-supervisor
+- Question:
+    - from feedback: "useful improvement" -> would a soliton F1 score on an unseen map on general thresholds be a sensible criterion 
