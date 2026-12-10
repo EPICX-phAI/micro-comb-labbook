@@ -324,6 +324,30 @@ Notebook: 'notebooks/2026-12-02_wp1_blind_labelling_tool.ipynb'
 
 **Next steps:** check labels -> repeat self-consistency if needed -> resolve mismatches -> threshold vs eye comparison (soliton precision/recall, general vs tuned)
 
+- Commit: code [9d55862]
+
 ## 03-12-2026 - MEETING: Supervisor & Co-supervisor
 - Question:
     - from feedback: "useful improvement" -> would a soliton F1 score on an unseen map on general thresholds be a sensible criterion 
+
+## 07-12-2026 - SESSION: WP1, eye-label analysis and threshold comparison
+Notebook: 'notebooks/2026-12-07_wp1_label_analysis.ipynb'
+
+- **Label check:** 231 cards, no duplicates or gaps. unstable 108, soliton 57, CW 49, quiet 16 (provisional -> other), unsure 1; no sub-types included
+- **Self-consistency:** 21/21 hidden repeats identical -> kappa= 1.0 (all labels and soliton vs not). No review needed
+- **Comparison table:** 'data/wp1_comparison.csv' (210 cells)
+- **Results:** (random sample. weighted for stratified sampling):
+
+| Map | Thresholds | Soliton precision | Recall |
+|---|---|---|---|
+| MAP00 | general = tuned | 0.70 (14/20) | 1.0 |
+| MAP01 | general → tuned | 0.25 (5/20) → 1.00 (5/5) | 1.0 |
+| MAP02 | general → tuned | 0.60 (12/20) → 1.00 (12/12) | 1.0 |
+
+- **Disagreement cells** (n=29): eye agreed with 27 (tuned missed 2 solitons)
+- **Conclusions:** threshold method over-labels solitons on its own map, fails on new runs (precision 0.25/0.60) -> per map tuning required due to difference in measurement runs
+- **Implications:** WP2 -> physically justified normalisation; models trained on tuned labels, evaluated on eye-labels; "useful improvement" = beat general and approach tuned on an unseen run without per-run tuning
+
+**Next steps:**  present findings -> start WP2
+
+- Commit: code []
